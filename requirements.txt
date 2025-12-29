@@ -1,0 +1,4 @@
+pydicom
+opencv-python
+PyQt5
+psutil
